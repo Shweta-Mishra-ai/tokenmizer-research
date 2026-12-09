@@ -1,0 +1,27 @@
+==========================================================================
+TokenMizer — extraction eval
+==========================================================================
+14 sessions (8 synthetic, 6 real) · 144 turns · 172 labelled items · 14 domains: audit/infra, audit/nlp, audit/python, audit/security, audit/storage, audit/systems, backend/go, backend/python, data/sql, devops/ci, frontend/react, frontend/typescript, ml/python, systems/rust
+match threshold: 0.6 token coverage of the expected item
+
+category                P      R     F1   recall                  n
+--------------------------------------------------------------------------
+completed_tasks       98%    98%    98%   ██████████████████     42
+pending_tasks        100%    90%    95%   ████████████████··     10
+decisions             97%   100%    99%   ██████████████████     40
+files                100%   100%   100%   ██████████████████     53
+errors                93%    96%    94%   █████████████████·     27
+--------------------------------------------------------------------------
+macro F1                            97%
+
+Generalisation — same extractor, scored by corpus origin
+  origin       sessions  macro F1
+  real                6       91%
+  synthetic           8       98%
+
+Label quality (independent of correctness)
+  labels emitted     : 169
+  mean length        : 35.6 chars
+  truncated mid-word : 0 (0%)
+  span >1 sentence   : 0 (0%)
+  near-duplicate pairs: 0
