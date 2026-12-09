@@ -1,0 +1,1696 @@
+{
+  "split": "test",
+  "model": "claude-sonnet-5",
+  "per_system": {
+    "openhands_codeact21": {
+      "sessions": 20,
+      "requests": 418,
+      "saving_vs_direct": {
+        "value": 0.786642260038995,
+        "ci95": [
+          0.7173767863347953,
+          0.8231719177363164
+        ]
+      },
+      "saving_vs_direct_cache": {
+        "value": 0.054176492254658926,
+        "ci95": [
+          -0.014791610550525247,
+          0.10905736017825551
+        ]
+      },
+      "cache_alone_saving_vs_direct": {
+        "value": 0.7744211914656167,
+        "ci95": [
+          0.7200789706775124,
+          0.8013412900511827
+        ]
+      },
+      "tokens_sent_reduction": {
+        "value": 0.37546720732706107,
+        "ci95": [
+          0.18136549980493022,
+          0.45917373640817305
+        ]
+      },
+      "retention_tokenmizer": {
+        "value": 0.9688093300786548,
+        "ci95": [
+          0.9554704333253531,
+          0.9874021109976167
+        ]
+      },
+      "retention_direct": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "sessions_costlier_than_direct_cache": 0.35
+    },
+    "sweagent_claude35sonnet": {
+      "sessions": 20,
+      "requests": 651,
+      "saving_vs_direct": {
+        "value": 0.8569884762537701,
+        "ci95": [
+          0.8158744253781766,
+          0.8739047578995602
+        ]
+      },
+      "saving_vs_direct_cache": {
+        "value": 0.23730815797616345,
+        "ci95": [
+          0.14457752065640495,
+          0.2869454856412227
+        ]
+      },
+      "cache_alone_saving_vs_direct": {
+        "value": 0.8124910797960778,
+        "ci95": [
+          0.7838817955360529,
+          0.8257862721918997
+        ]
+      },
+      "tokens_sent_reduction": {
+        "value": 0.5736245345949882,
+        "ci95": [
+          0.4535408651935888,
+          0.6224827606224903
+        ]
+      },
+      "retention_tokenmizer": {
+        "value": 0.9526348808030113,
+        "ci95": [
+          0.9406409322651129,
+          0.9677933109184215
+        ]
+      },
+      "retention_direct": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "sessions_costlier_than_direct_cache": 0.05
+    },
+    "sweagent_claude3opus": {
+      "sessions": 20,
+      "requests": 369,
+      "saving_vs_direct": {
+        "value": 0.6952910151355618,
+        "ci95": [
+          0.678417729118801,
+          0.7112447803836615
+        ]
+      },
+      "saving_vs_direct_cache": {
+        "value": 0.01824213823565146,
+        "ci95": [
+          -0.009690822215831618,
+          0.06417816544058774
+        ]
+      },
+      "cache_alone_saving_vs_direct": {
+        "value": 0.6896291878764934,
+        "ci95": [
+          0.6725121628306456,
+          0.7069101472115251
+        ]
+      },
+      "tokens_sent_reduction": {
+        "value": 0.07516210527674316,
+        "ci95": [
+          0.02492347075777379,
+          0.13329734649130942
+        ]
+      },
+      "retention_tokenmizer": {
+        "value": 0.9959155888359428,
+        "ci95": [
+          0.9925821264570823,
+          0.9989331436699858
+        ]
+      },
+      "retention_direct": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "sessions_costlier_than_direct_cache": 0.25
+    },
+    "sweagent_gpt4": {
+      "sessions": 20,
+      "requests": 434,
+      "saving_vs_direct": {
+        "value": 0.7642863229766441,
+        "ci95": [
+          0.7299582956980248,
+          0.783821268547918
+        ]
+      },
+      "saving_vs_direct_cache": {
+        "value": 0.05502886218390679,
+        "ci95": [
+          0.0322163928267567,
+          0.07458581231187689
+        ]
+      },
+      "cache_alone_saving_vs_direct": {
+        "value": 0.7505599191440813,
+        "ci95": [
+          0.7200397539515344,
+          0.7681832519086194
+        ]
+      },
+      "tokens_sent_reduction": {
+        "value": 0.30312590676670825,
+        "ci95": [
+          0.22058459635013916,
+          0.3641091619332476
+        ]
+      },
+      "retention_tokenmizer": {
+        "value": 0.9879676219645592,
+        "ci95": [
+          0.9783751010509296,
+          0.9958183990442055
+        ]
+      },
+      "retention_direct": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "sessions_costlier_than_direct_cache": 0.05
+    },
+    "sweagent_gpt4o": {
+      "sessions": 20,
+      "requests": 721,
+      "saving_vs_direct": {
+        "value": 0.8609508959732862,
+        "ci95": [
+          0.8413857751703031,
+          0.8716822830930298
+        ]
+      },
+      "saving_vs_direct_cache": {
+        "value": 0.2290326223584891,
+        "ci95": [
+          0.1838340076460454,
+          0.25696033786919636
+        ]
+      },
+      "cache_alone_saving_vs_direct": {
+        "value": 0.8196433363340444,
+        "ci95": [
+          0.8058238492538594,
+          0.8281530670396516
+        ]
+      },
+      "tokens_sent_reduction": {
+        "value": 0.5602256137317001,
+        "ci95": [
+          0.49805592815237654,
+          0.6013397263692493
+        ]
+      },
+      "retention_tokenmizer": {
+        "value": 0.9626525778830388,
+        "ci95": [
+          0.9493979824275952,
+          0.9762261726279717
+        ]
+      },
+      "retention_direct": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "sessions_costlier_than_direct_cache": 0.0
+    }
+  },
+  "failures": 0,
+  "tokenmizer_product": {
+    "version": "0.6.1",
+    "commit": "1348380a307a8697eb41955b5ad53e55b9ae8d94",
+    "dirty": false
+  },
+  "overall": {
+    "sessions": 100,
+    "requests": 2593,
+    "saving_vs_direct": {
+      "value": 0.8271774913956832,
+      "ci95": [
+        0.8036709041610773,
+        0.842731030640762
+      ]
+    },
+    "saving_vs_direct_cache": {
+      "value": 0.15796051251611243,
+      "ci95": [
+        0.11289864488609103,
+        0.19390266646629772
+      ]
+    },
+    "cache_alone_saving_vs_direct": {
+      "value": 0.7947572398050705,
+      "ci95": [
+        0.7781696877606545,
+        0.806082992302648
+      ]
+    },
+    "tokens_sent_reduction": {
+      "value": 0.4785233588545259,
+      "ci95": [
+        0.4091339059014738,
+        0.5240413433665332
+      ]
+    },
+    "retention_tokenmizer": {
+      "value": 0.9701227180087594,
+      "ci95": [
+        0.9631406505967705,
+        0.9781093072010141
+      ]
+    },
+    "retention_direct": {
+      "value": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "sessions_costlier_than_direct_cache": 0.14
+  },
+  "rows": [
+    {
+      "requests": 36,
+      "direct": 604098.0,
+      "direct_cache": 114516.05,
+      "tokenmizer": 94519.1,
+      "sent_direct": 604098,
+      "sent_tokenmizer": 296389,
+      "needed": 241,
+      "kept_direct": 241,
+      "kept_tokenmizer": 235,
+      "nodes": 33,
+      "session_id": "openhands_codeact21__django__django-11620",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 32,
+      "direct": 1059597.0,
+      "direct_cache": 218595.5,
+      "tokenmizer": 206700.45,
+      "sent_direct": 1059597,
+      "sent_tokenmizer": 493308,
+      "needed": 213,
+      "kept_direct": 213,
+      "kept_tokenmizer": 200,
+      "nodes": 62,
+      "session_id": "openhands_codeact21__sphinx-doc__sphinx-8474",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 17,
+      "direct": 242203.0,
+      "direct_cache": 62210.35,
+      "tokenmizer": 67668.55,
+      "sent_direct": 242203,
+      "sent_tokenmizer": 186500,
+      "needed": 205,
+      "kept_direct": 205,
+      "kept_tokenmizer": 190,
+      "nodes": 30,
+      "session_id": "openhands_codeact21__sympy__sympy-17655",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 18,
+      "direct": 111743.0,
+      "direct_cache": 33897.0,
+      "tokenmizer": 33897.0,
+      "sent_direct": 111743,
+      "sent_tokenmizer": 111743,
+      "needed": 119,
+      "kept_direct": 119,
+      "kept_tokenmizer": 119,
+      "nodes": 26,
+      "session_id": "openhands_codeact21__sympy__sympy-13471",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 17,
+      "direct": 189643.0,
+      "direct_cache": 54149.35,
+      "tokenmizer": 54144.700000000004,
+      "sent_direct": 189643,
+      "sent_tokenmizer": 189626,
+      "needed": 181,
+      "kept_direct": 181,
+      "kept_tokenmizer": 181,
+      "nodes": 29,
+      "session_id": "openhands_codeact21__django__django-15320",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 19,
+      "direct": 110534.0,
+      "direct_cache": 31307.3,
+      "tokenmizer": 31301.550000000003,
+      "sent_direct": 110534,
+      "sent_tokenmizer": 110515,
+      "needed": 136,
+      "kept_direct": 136,
+      "kept_tokenmizer": 136,
+      "nodes": 19,
+      "session_id": "openhands_codeact21__django__django-11905",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 21,
+      "direct": 165485.0,
+      "direct_cache": 43444.65,
+      "tokenmizer": 47956.45,
+      "sent_direct": 165485,
+      "sent_tokenmizer": 147812,
+      "needed": 193,
+      "kept_direct": 193,
+      "kept_tokenmizer": 193,
+      "nodes": 18,
+      "session_id": "openhands_codeact21__django__django-15781",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 25,
+      "direct": 250025.0,
+      "direct_cache": 57054.3,
+      "tokenmizer": 60109.950000000004,
+      "sent_direct": 250025,
+      "sent_tokenmizer": 181532,
+      "needed": 278,
+      "kept_direct": 278,
+      "kept_tokenmizer": 255,
+      "nodes": 29,
+      "session_id": "openhands_codeact21__pydata__xarray-3364",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 13,
+      "direct": 83185.0,
+      "direct_cache": 27338.75,
+      "tokenmizer": 27333.6,
+      "sent_direct": 83185,
+      "sent_tokenmizer": 83172,
+      "needed": 109,
+      "kept_direct": 109,
+      "kept_tokenmizer": 109,
+      "nodes": 14,
+      "session_id": "openhands_codeact21__sympy__sympy-18835",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 19,
+      "direct": 281690.0,
+      "direct_cache": 77980.6,
+      "tokenmizer": 83060.7,
+      "sent_direct": 281690,
+      "sent_tokenmizer": 220314,
+      "needed": 103,
+      "kept_direct": 103,
+      "kept_tokenmizer": 103,
+      "nodes": 25,
+      "session_id": "openhands_codeact21__scikit-learn__scikit-learn-13584",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 11,
+      "direct": 84162.0,
+      "direct_cache": 28297.3,
+      "tokenmizer": 28293.25,
+      "sent_direct": 84162,
+      "sent_tokenmizer": 84151,
+      "needed": 111,
+      "kept_direct": 111,
+      "kept_tokenmizer": 111,
+      "nodes": 20,
+      "session_id": "openhands_codeact21__psf__requests-863",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 11,
+      "direct": 68770.0,
+      "direct_cache": 29018.35,
+      "tokenmizer": 29008.45,
+      "sent_direct": 68770,
+      "sent_tokenmizer": 68748,
+      "needed": 106,
+      "kept_direct": 106,
+      "kept_tokenmizer": 106,
+      "nodes": 14,
+      "session_id": "openhands_codeact21__django__django-16595",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 57,
+      "direct": 1193789.0,
+      "direct_cache": 177432.65,
+      "tokenmizer": 135660.05,
+      "sent_direct": 1193789,
+      "sent_tokenmizer": 516209,
+      "needed": 737,
+      "kept_direct": 737,
+      "kept_tokenmizer": 695,
+      "nodes": 48,
+      "session_id": "openhands_codeact21__django__django-14855",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 9,
+      "direct": 104483.0,
+      "direct_cache": 45330.0,
+      "tokenmizer": 45326.15,
+      "sent_direct": 104483,
+      "sent_tokenmizer": 104474,
+      "needed": 94,
+      "kept_direct": 94,
+      "kept_tokenmizer": 94,
+      "nodes": 15,
+      "session_id": "openhands_codeact21__sympy__sympy-21055",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 14,
+      "direct": 123989.0,
+      "direct_cache": 39160.7,
+      "tokenmizer": 41404.65,
+      "sent_direct": 123989,
+      "sent_tokenmizer": 114359,
+      "needed": 80,
+      "kept_direct": 80,
+      "kept_tokenmizer": 78,
+      "nodes": 19,
+      "session_id": "openhands_codeact21__sympy__sympy-17139",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 18,
+      "direct": 108411.0,
+      "direct_cache": 30750.25,
+      "tokenmizer": 30750.25,
+      "sent_direct": 108411,
+      "sent_tokenmizer": 108411,
+      "needed": 121,
+      "kept_direct": 121,
+      "kept_tokenmizer": 121,
+      "nodes": 23,
+      "session_id": "openhands_codeact21__astropy__astropy-14365",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 10,
+      "direct": 89635.0,
+      "direct_cache": 32700.9,
+      "tokenmizer": 32700.9,
+      "sent_direct": 89635,
+      "sent_tokenmizer": 89635,
+      "needed": 68,
+      "kept_direct": 68,
+      "kept_tokenmizer": 68,
+      "nodes": 18,
+      "session_id": "openhands_codeact21__sympy__sympy-13177",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 23,
+      "direct": 161372.0,
+      "direct_cache": 39579.4,
+      "tokenmizer": 40017.3,
+      "sent_direct": 161372,
+      "sent_tokenmizer": 151666,
+      "needed": 148,
+      "kept_direct": 148,
+      "kept_tokenmizer": 148,
+      "nodes": 22,
+      "session_id": "openhands_codeact21__scikit-learn__scikit-learn-14087",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 38,
+      "direct": 921999.0,
+      "direct_cache": 177760.5,
+      "tokenmizer": 154588.65,
+      "sent_direct": 921999,
+      "sent_tokenmizer": 419191,
+      "needed": 347,
+      "kept_direct": 347,
+      "kept_tokenmizer": 333,
+      "nodes": 50,
+      "session_id": "openhands_codeact21__sphinx-doc__sphinx-11445",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 10,
+      "direct": 156232.0,
+      "direct_cache": 57998.35,
+      "tokenmizer": 59397.05,
+      "sent_direct": 156232,
+      "sent_tokenmizer": 138793,
+      "needed": 97,
+      "kept_direct": 97,
+      "kept_tokenmizer": 97,
+      "nodes": 13,
+      "session_id": "openhands_codeact21__scikit-learn__scikit-learn-13496",
+      "system": "openhands_codeact21"
+    },
+    {
+      "requests": 46,
+      "direct": 673485.0,
+      "direct_cache": 125583.90000000001,
+      "tokenmizer": 105444.4,
+      "sent_direct": 673485,
+      "sent_tokenmizer": 344910,
+      "needed": 383,
+      "kept_direct": 383,
+      "kept_tokenmizer": 372,
+      "nodes": 31,
+      "session_id": "sweagent_claude35sonnet__sympy__sympy-12171",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 9,
+      "direct": 21710.0,
+      "direct_cache": 11999.45,
+      "tokenmizer": 11978.3,
+      "sent_direct": 21710,
+      "sent_tokenmizer": 21683,
+      "needed": 81,
+      "kept_direct": 81,
+      "kept_tokenmizer": 81,
+      "nodes": 13,
+      "session_id": "sweagent_claude35sonnet__scikit-learn__scikit-learn-13779",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 77,
+      "direct": 2125258.0,
+      "direct_cache": 324811.45,
+      "tokenmizer": 208625.25,
+      "sent_direct": 2125258,
+      "sent_tokenmizer": 667379,
+      "needed": 648,
+      "kept_direct": 648,
+      "kept_tokenmizer": 605,
+      "nodes": 54,
+      "session_id": "sweagent_claude35sonnet__matplotlib__matplotlib-23299",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 18,
+      "direct": 104705.0,
+      "direct_cache": 35343.5,
+      "tokenmizer": 35343.5,
+      "sent_direct": 104705,
+      "sent_tokenmizer": 104705,
+      "needed": 145,
+      "kept_direct": 145,
+      "kept_tokenmizer": 145,
+      "nodes": 19,
+      "session_id": "sweagent_claude35sonnet__sphinx-doc__sphinx-8801",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 26,
+      "direct": 546819.0,
+      "direct_cache": 116080.40000000001,
+      "tokenmizer": 93131.6,
+      "sent_direct": 546819,
+      "sent_tokenmizer": 217014,
+      "needed": 238,
+      "kept_direct": 238,
+      "kept_tokenmizer": 212,
+      "nodes": 40,
+      "session_id": "sweagent_claude35sonnet__django__django-11905",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 28,
+      "direct": 307604.0,
+      "direct_cache": 73419.0,
+      "tokenmizer": 71234.75,
+      "sent_direct": 307604,
+      "sent_tokenmizer": 235633,
+      "needed": 340,
+      "kept_direct": 340,
+      "kept_tokenmizer": 337,
+      "nodes": 40,
+      "session_id": "sweagent_claude35sonnet__django__django-11848",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 70,
+      "direct": 1644034.0,
+      "direct_cache": 258694.55000000002,
+      "tokenmizer": 182944.55,
+      "sent_direct": 1644034,
+      "sent_tokenmizer": 541137,
+      "needed": 767,
+      "kept_direct": 767,
+      "kept_tokenmizer": 701,
+      "nodes": 69,
+      "session_id": "sweagent_claude35sonnet__django__django-13033",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 41,
+      "direct": 663922.0,
+      "direct_cache": 129150.75,
+      "tokenmizer": 111673.2,
+      "sent_direct": 663922,
+      "sent_tokenmizer": 354551,
+      "needed": 520,
+      "kept_direct": 520,
+      "kept_tokenmizer": 490,
+      "nodes": 36,
+      "session_id": "sweagent_claude35sonnet__sympy__sympy-24152",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 25,
+      "direct": 197703.0,
+      "direct_cache": 53668.8,
+      "tokenmizer": 51321.3,
+      "sent_direct": 197703,
+      "sent_tokenmizer": 144851,
+      "needed": 224,
+      "kept_direct": 224,
+      "kept_tokenmizer": 216,
+      "nodes": 31,
+      "session_id": "sweagent_claude35sonnet__sphinx-doc__sphinx-10325",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 7,
+      "direct": 17477.0,
+      "direct_cache": 10171.3,
+      "tokenmizer": 10165.8,
+      "sent_direct": 17477,
+      "sent_tokenmizer": 17463,
+      "needed": 71,
+      "kept_direct": 71,
+      "kept_tokenmizer": 71,
+      "nodes": 17,
+      "session_id": "sweagent_claude35sonnet__pylint-dev__pylint-6506",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 35,
+      "direct": 483171.0,
+      "direct_cache": 102738.1,
+      "tokenmizer": 92821.35,
+      "sent_direct": 483171,
+      "sent_tokenmizer": 309405,
+      "needed": 347,
+      "kept_direct": 347,
+      "kept_tokenmizer": 334,
+      "nodes": 52,
+      "session_id": "sweagent_claude35sonnet__scikit-learn__scikit-learn-13497",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 34,
+      "direct": 737465.0,
+      "direct_cache": 144920.25,
+      "tokenmizer": 118639.8,
+      "sent_direct": 737465,
+      "sent_tokenmizer": 353905,
+      "needed": 252,
+      "kept_direct": 252,
+      "kept_tokenmizer": 239,
+      "nodes": 212,
+      "session_id": "sweagent_claude35sonnet__astropy__astropy-14365",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 71,
+      "direct": 1901134.0,
+      "direct_cache": 317671.4,
+      "tokenmizer": 208826.35,
+      "sent_direct": 1901134,
+      "sent_tokenmizer": 622417,
+      "needed": 830,
+      "kept_direct": 830,
+      "kept_tokenmizer": 784,
+      "nodes": 50,
+      "session_id": "sweagent_claude35sonnet__pydata__xarray-4493",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 19,
+      "direct": 79681.0,
+      "direct_cache": 27295.25,
+      "tokenmizer": 27282.75,
+      "sent_direct": 79681,
+      "sent_tokenmizer": 79656,
+      "needed": 141,
+      "kept_direct": 141,
+      "kept_tokenmizer": 141,
+      "nodes": 21,
+      "session_id": "sweagent_claude35sonnet__sympy__sympy-16503",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 19,
+      "direct": 118348.0,
+      "direct_cache": 33896.0,
+      "tokenmizer": 35233.9,
+      "sent_direct": 118348,
+      "sent_tokenmizer": 108953,
+      "needed": 269,
+      "kept_direct": 269,
+      "kept_tokenmizer": 261,
+      "nodes": 38,
+      "session_id": "sweagent_claude35sonnet__sympy__sympy-18057",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 25,
+      "direct": 187094.0,
+      "direct_cache": 47631.75,
+      "tokenmizer": 44694.25,
+      "sent_direct": 187094,
+      "sent_tokenmizer": 117304,
+      "needed": 177,
+      "kept_direct": 177,
+      "kept_tokenmizer": 172,
+      "nodes": 26,
+      "session_id": "sweagent_claude35sonnet__sympy__sympy-15308",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 12,
+      "direct": 50809.0,
+      "direct_cache": 19314.45,
+      "tokenmizer": 19314.45,
+      "sent_direct": 50809,
+      "sent_tokenmizer": 50809,
+      "needed": 154,
+      "kept_direct": 154,
+      "kept_tokenmizer": 154,
+      "nodes": 33,
+      "session_id": "sweagent_claude35sonnet__sympy__sympy-13471",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 16,
+      "direct": 86580.0,
+      "direct_cache": 28822.0,
+      "tokenmizer": 28809.0,
+      "sent_direct": 86580,
+      "sent_tokenmizer": 86532,
+      "needed": 143,
+      "kept_direct": 143,
+      "kept_tokenmizer": 143,
+      "nodes": 20,
+      "session_id": "sweagent_claude35sonnet__matplotlib__matplotlib-23562",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 12,
+      "direct": 73465.0,
+      "direct_cache": 27672.65,
+      "tokenmizer": 27644.2,
+      "sent_direct": 73465,
+      "sent_tokenmizer": 73370,
+      "needed": 160,
+      "kept_direct": 160,
+      "kept_tokenmizer": 160,
+      "nodes": 24,
+      "session_id": "sweagent_claude35sonnet__psf__requests-2148",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 61,
+      "direct": 2379757.0,
+      "direct_cache": 436267.10000000003,
+      "tokenmizer": 288245.8,
+      "sent_direct": 2379757,
+      "sent_tokenmizer": 835473,
+      "needed": 486,
+      "kept_direct": 486,
+      "kept_tokenmizer": 456,
+      "nodes": 113,
+      "session_id": "sweagent_claude35sonnet__sphinx-doc__sphinx-8506",
+      "system": "sweagent_claude35sonnet"
+    },
+    {
+      "requests": 18,
+      "direct": 125922.0,
+      "direct_cache": 35021.05,
+      "tokenmizer": 35387.5,
+      "sent_direct": 125922,
+      "sent_tokenmizer": 99481,
+      "needed": 243,
+      "kept_direct": 243,
+      "kept_tokenmizer": 241,
+      "nodes": 35,
+      "session_id": "sweagent_claude3opus__django__django-13321",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 24,
+      "direct": 76348.0,
+      "direct_cache": 15027.25,
+      "tokenmizer": 14859.050000000001,
+      "sent_direct": 76348,
+      "sent_tokenmizer": 75829,
+      "needed": 128,
+      "kept_direct": 128,
+      "kept_tokenmizer": 128,
+      "nodes": 16,
+      "session_id": "sweagent_claude3opus__django__django-16873",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 19,
+      "direct": 109424.0,
+      "direct_cache": 31898.9,
+      "tokenmizer": 33198.9,
+      "sent_direct": 109424,
+      "sent_tokenmizer": 94571,
+      "needed": 136,
+      "kept_direct": 136,
+      "kept_tokenmizer": 135,
+      "nodes": 81,
+      "session_id": "sweagent_claude3opus__django__django-15388",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 15,
+      "direct": 45874.0,
+      "direct_cache": 16590.75,
+      "tokenmizer": 16576.55,
+      "sent_direct": 45874,
+      "sent_tokenmizer": 45814,
+      "needed": 129,
+      "kept_direct": 129,
+      "kept_tokenmizer": 129,
+      "nodes": 32,
+      "session_id": "sweagent_claude3opus__sympy__sympy-13471",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 15,
+      "direct": 74559.0,
+      "direct_cache": 26311.5,
+      "tokenmizer": 26293.7,
+      "sent_direct": 74559,
+      "sent_tokenmizer": 74499,
+      "needed": 204,
+      "kept_direct": 204,
+      "kept_tokenmizer": 204,
+      "nodes": 37,
+      "session_id": "sweagent_claude3opus__pydata__xarray-3364",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 20,
+      "direct": 101086.0,
+      "direct_cache": 31396.65,
+      "tokenmizer": 31376.85,
+      "sent_direct": 101086,
+      "sent_tokenmizer": 101006,
+      "needed": 134,
+      "kept_direct": 134,
+      "kept_tokenmizer": 134,
+      "nodes": 88,
+      "session_id": "sweagent_claude3opus__sympy__sympy-21614",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 19,
+      "direct": 108614.0,
+      "direct_cache": 35350.55,
+      "tokenmizer": 35326.65,
+      "sent_direct": 108614,
+      "sent_tokenmizer": 108534,
+      "needed": 158,
+      "kept_direct": 158,
+      "kept_tokenmizer": 158,
+      "nodes": 48,
+      "session_id": "sweagent_claude3opus__sympy__sympy-13915",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 19,
+      "direct": 108221.0,
+      "direct_cache": 34537.4,
+      "tokenmizer": 34264.05,
+      "sent_direct": 108221,
+      "sent_tokenmizer": 84933,
+      "needed": 134,
+      "kept_direct": 134,
+      "kept_tokenmizer": 131,
+      "nodes": 41,
+      "session_id": "sweagent_claude3opus__django__django-13315",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 18,
+      "direct": 106490.0,
+      "direct_cache": 31838.95,
+      "tokenmizer": 32336.5,
+      "sent_direct": 106490,
+      "sent_tokenmizer": 98099,
+      "needed": 133,
+      "kept_direct": 133,
+      "kept_tokenmizer": 133,
+      "nodes": 20,
+      "session_id": "sweagent_claude3opus__sympy__sympy-12236",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 24,
+      "direct": 83427.0,
+      "direct_cache": 20765.15,
+      "tokenmizer": 20743.75,
+      "sent_direct": 83427,
+      "sent_tokenmizer": 83331,
+      "needed": 187,
+      "kept_direct": 187,
+      "kept_tokenmizer": 187,
+      "nodes": 21,
+      "session_id": "sweagent_claude3opus__django__django-14730",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 17,
+      "direct": 105975.0,
+      "direct_cache": 34703.75,
+      "tokenmizer": 34686.0,
+      "sent_direct": 105975,
+      "sent_tokenmizer": 105900,
+      "needed": 130,
+      "kept_direct": 130,
+      "kept_tokenmizer": 130,
+      "nodes": 23,
+      "session_id": "sweagent_claude3opus__scikit-learn__scikit-learn-14087",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 21,
+      "direct": 109002.0,
+      "direct_cache": 32417.600000000002,
+      "tokenmizer": 33287.85,
+      "sent_direct": 109002,
+      "sent_tokenmizer": 108855,
+      "needed": 195,
+      "kept_direct": 195,
+      "kept_tokenmizer": 195,
+      "nodes": 35,
+      "session_id": "sweagent_claude3opus__psf__requests-1963",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 14,
+      "direct": 54769.0,
+      "direct_cache": 16962.15,
+      "tokenmizer": 16948.35,
+      "sent_direct": 54769,
+      "sent_tokenmizer": 54713,
+      "needed": 82,
+      "kept_direct": 82,
+      "kept_tokenmizer": 82,
+      "nodes": 19,
+      "session_id": "sweagent_claude3opus__sympy__sympy-18621",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 13,
+      "direct": 51227.0,
+      "direct_cache": 22096.05,
+      "tokenmizer": 22075.45,
+      "sent_direct": 51227,
+      "sent_tokenmizer": 51175,
+      "needed": 120,
+      "kept_direct": 120,
+      "kept_tokenmizer": 120,
+      "nodes": 27,
+      "session_id": "sweagent_claude3opus__sympy__sympy-12481",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 15,
+      "direct": 88082.0,
+      "direct_cache": 29196.85,
+      "tokenmizer": 29182.65,
+      "sent_direct": 88082,
+      "sent_tokenmizer": 88022,
+      "needed": 117,
+      "kept_direct": 117,
+      "kept_tokenmizer": 117,
+      "nodes": 21,
+      "session_id": "sweagent_claude3opus__matplotlib__matplotlib-18869",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 14,
+      "direct": 117605.0,
+      "direct_cache": 42364.700000000004,
+      "tokenmizer": 29241.35,
+      "sent_direct": 117605,
+      "sent_tokenmizer": 69504,
+      "needed": 139,
+      "kept_direct": 139,
+      "kept_tokenmizer": 136,
+      "nodes": 36,
+      "session_id": "sweagent_claude3opus__pytest-dev__pytest-7168",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 18,
+      "direct": 114186.0,
+      "direct_cache": 38862.25,
+      "tokenmizer": 38846.85,
+      "sent_direct": 114186,
+      "sent_tokenmizer": 114114,
+      "needed": 149,
+      "kept_direct": 149,
+      "kept_tokenmizer": 149,
+      "nodes": 28,
+      "session_id": "sweagent_claude3opus__django__django-13757",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 23,
+      "direct": 85584.0,
+      "direct_cache": 21897.55,
+      "tokenmizer": 22123.4,
+      "sent_direct": 85584,
+      "sent_tokenmizer": 68438,
+      "needed": 175,
+      "kept_direct": 175,
+      "kept_tokenmizer": 172,
+      "nodes": 31,
+      "session_id": "sweagent_claude3opus__django__django-11905",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 21,
+      "direct": 97333.0,
+      "direct_cache": 30287.05,
+      "tokenmizer": 30263.25,
+      "sent_direct": 97333,
+      "sent_tokenmizer": 97249,
+      "needed": 131,
+      "kept_direct": 131,
+      "kept_tokenmizer": 131,
+      "nodes": 21,
+      "session_id": "sweagent_claude3opus__sympy__sympy-16988",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 22,
+      "direct": 95866.0,
+      "direct_cache": 29637.6,
+      "tokenmizer": 29616.35,
+      "sent_direct": 95866,
+      "sent_tokenmizer": 95756,
+      "needed": 114,
+      "kept_direct": 114,
+      "kept_tokenmizer": 114,
+      "nodes": 79,
+      "session_id": "sweagent_claude3opus__django__django-11815",
+      "system": "sweagent_claude3opus"
+    },
+    {
+      "requests": 10,
+      "direct": 36509.0,
+      "direct_cache": 14187.85,
+      "tokenmizer": 14172.6,
+      "sent_direct": 36509,
+      "sent_tokenmizer": 36459,
+      "needed": 109,
+      "kept_direct": 109,
+      "kept_tokenmizer": 109,
+      "nodes": 17,
+      "session_id": "sweagent_gpt4__psf__requests-2317",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 36,
+      "direct": 324221.0,
+      "direct_cache": 60795.850000000006,
+      "tokenmizer": 53611.75,
+      "sent_direct": 324221,
+      "sent_tokenmizer": 133086,
+      "needed": 270,
+      "kept_direct": 270,
+      "kept_tokenmizer": 269,
+      "nodes": 30,
+      "session_id": "sweagent_gpt4__scikit-learn__scikit-learn-14087",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 11,
+      "direct": 36113.0,
+      "direct_cache": 15301.4,
+      "tokenmizer": 15285.65,
+      "sent_direct": 36113,
+      "sent_tokenmizer": 36058,
+      "needed": 78,
+      "kept_direct": 78,
+      "kept_tokenmizer": 78,
+      "nodes": 13,
+      "session_id": "sweagent_gpt4__sphinx-doc__sphinx-8713",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 17,
+      "direct": 106874.0,
+      "direct_cache": 32886.65,
+      "tokenmizer": 32867.9,
+      "sent_direct": 106874,
+      "sent_tokenmizer": 106789,
+      "needed": 309,
+      "kept_direct": 309,
+      "kept_tokenmizer": 309,
+      "nodes": 43,
+      "session_id": "sweagent_gpt4__django__django-15388",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 7,
+      "direct": 22270.0,
+      "direct_cache": 14048.1,
+      "tokenmizer": 14029.85,
+      "sent_direct": 22270,
+      "sent_tokenmizer": 22235,
+      "needed": 107,
+      "kept_direct": 107,
+      "kept_tokenmizer": 107,
+      "nodes": 28,
+      "session_id": "sweagent_gpt4__django__django-14999",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 33,
+      "direct": 400647.0,
+      "direct_cache": 96320.6,
+      "tokenmizer": 90048.05,
+      "sent_direct": 400647,
+      "sent_tokenmizer": 289610,
+      "needed": 248,
+      "kept_direct": 248,
+      "kept_tokenmizer": 248,
+      "nodes": 18,
+      "session_id": "sweagent_gpt4__sympy__sympy-21614",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 13,
+      "direct": 58039.0,
+      "direct_cache": 25383.5,
+      "tokenmizer": 25362.25,
+      "sent_direct": 58039,
+      "sent_tokenmizer": 57974,
+      "needed": 148,
+      "kept_direct": 148,
+      "kept_tokenmizer": 148,
+      "nodes": 28,
+      "session_id": "sweagent_gpt4__sympy__sympy-13915",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 34,
+      "direct": 412176.0,
+      "direct_cache": 88446.8,
+      "tokenmizer": 80897.1,
+      "sent_direct": 412176,
+      "sent_tokenmizer": 268643,
+      "needed": 227,
+      "kept_direct": 227,
+      "kept_tokenmizer": 210,
+      "nodes": 29,
+      "session_id": "sweagent_gpt4__sympy__sympy-13031",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 11,
+      "direct": 30904.0,
+      "direct_cache": 12648.199999999999,
+      "tokenmizer": 12635.6,
+      "sent_direct": 30904,
+      "sent_tokenmizer": 30860,
+      "needed": 81,
+      "kept_direct": 81,
+      "kept_tokenmizer": 81,
+      "nodes": 19,
+      "session_id": "sweagent_gpt4__sympy__sympy-12454",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 11,
+      "direct": 54385.0,
+      "direct_cache": 20019.25,
+      "tokenmizer": 16751.55,
+      "sent_direct": 54385,
+      "sent_tokenmizer": 39201,
+      "needed": 109,
+      "kept_direct": 109,
+      "kept_tokenmizer": 108,
+      "nodes": 20,
+      "session_id": "sweagent_gpt4__sympy__sympy-21171",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 30,
+      "direct": 304156.0,
+      "direct_cache": 70147.95,
+      "tokenmizer": 67128.55,
+      "sent_direct": 304156,
+      "sent_tokenmizer": 198493,
+      "needed": 333,
+      "kept_direct": 333,
+      "kept_tokenmizer": 323,
+      "nodes": 38,
+      "session_id": "sweagent_gpt4__matplotlib__matplotlib-26011",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 27,
+      "direct": 330921.0,
+      "direct_cache": 81728.4,
+      "tokenmizer": 80954.9,
+      "sent_direct": 330921,
+      "sent_tokenmizer": 230956,
+      "needed": 301,
+      "kept_direct": 301,
+      "kept_tokenmizer": 299,
+      "nodes": 16,
+      "session_id": "sweagent_gpt4__sympy__sympy-18199",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 31,
+      "direct": 366873.0,
+      "direct_cache": 83166.5,
+      "tokenmizer": 74545.9,
+      "sent_direct": 366873,
+      "sent_tokenmizer": 223530,
+      "needed": 396,
+      "kept_direct": 396,
+      "kept_tokenmizer": 394,
+      "nodes": 36,
+      "session_id": "sweagent_gpt4__sympy__sympy-20639",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 7,
+      "direct": 27107.0,
+      "direct_cache": 16556.35,
+      "tokenmizer": 16542.6,
+      "sent_direct": 27107,
+      "sent_tokenmizer": 27072,
+      "needed": 39,
+      "kept_direct": 39,
+      "kept_tokenmizer": 39,
+      "nodes": 13,
+      "session_id": "sweagent_gpt4__django__django-13658",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 28,
+      "direct": 324421.0,
+      "direct_cache": 74361.0,
+      "tokenmizer": 68712.9,
+      "sent_direct": 324421,
+      "sent_tokenmizer": 205666,
+      "needed": 292,
+      "kept_direct": 292,
+      "kept_tokenmizer": 288,
+      "nodes": 51,
+      "session_id": "sweagent_gpt4__mwaskom__seaborn-3190",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 33,
+      "direct": 388914.0,
+      "direct_cache": 83563.7,
+      "tokenmizer": 76241.45,
+      "sent_direct": 388914,
+      "sent_tokenmizer": 245549,
+      "needed": 312,
+      "kept_direct": 312,
+      "kept_tokenmizer": 299,
+      "nodes": 50,
+      "session_id": "sweagent_gpt4__sympy__sympy-11400",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 15,
+      "direct": 170951.0,
+      "direct_cache": 65929.6,
+      "tokenmizer": 65907.35,
+      "sent_direct": 170951,
+      "sent_tokenmizer": 170876,
+      "needed": 304,
+      "kept_direct": 304,
+      "kept_tokenmizer": 304,
+      "nodes": 16,
+      "session_id": "sweagent_gpt4__django__django-13230",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 35,
+      "direct": 328478.0,
+      "direct_cache": 79744.35,
+      "tokenmizer": 79843.6,
+      "sent_direct": 328478,
+      "sent_tokenmizer": 279496,
+      "needed": 260,
+      "kept_direct": 260,
+      "kept_tokenmizer": 260,
+      "nodes": 64,
+      "session_id": "sweagent_gpt4__django__django-11999",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 32,
+      "direct": 389254.0,
+      "direct_cache": 82131.75,
+      "tokenmizer": 74179.65,
+      "sent_direct": 389254,
+      "sent_tokenmizer": 237277,
+      "needed": 453,
+      "kept_direct": 453,
+      "kept_tokenmizer": 448,
+      "nodes": 35,
+      "session_id": "sweagent_gpt4__sympy__sympy-15011",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 13,
+      "direct": 87840.0,
+      "direct_cache": 30543.2,
+      "tokenmizer": 30526.45,
+      "sent_direct": 87840,
+      "sent_tokenmizer": 87775,
+      "needed": 195,
+      "kept_direct": 195,
+      "kept_tokenmizer": 195,
+      "nodes": 38,
+      "session_id": "sweagent_gpt4__psf__requests-2148",
+      "system": "sweagent_gpt4"
+    },
+    {
+      "requests": 63,
+      "direct": 956086.0,
+      "direct_cache": 150137.30000000002,
+      "tokenmizer": 110671.9,
+      "sent_direct": 956086,
+      "sent_tokenmizer": 261089,
+      "needed": 400,
+      "kept_direct": 400,
+      "kept_tokenmizer": 363,
+      "nodes": 60,
+      "session_id": "sweagent_gpt4o__django__django-11001",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 8,
+      "direct": 31454.0,
+      "direct_cache": 14843.05,
+      "tokenmizer": 14840.2,
+      "sent_direct": 31454,
+      "sent_tokenmizer": 31446,
+      "needed": 35,
+      "kept_direct": 35,
+      "kept_tokenmizer": 35,
+      "nodes": 29,
+      "session_id": "sweagent_gpt4o__pytest-dev__pytest-11143",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 48,
+      "direct": 1102276.0,
+      "direct_cache": 194587.0,
+      "tokenmizer": 137174.95,
+      "sent_direct": 1102276,
+      "sent_tokenmizer": 442867,
+      "needed": 447,
+      "kept_direct": 447,
+      "kept_tokenmizer": 437,
+      "nodes": 113,
+      "session_id": "sweagent_gpt4o__pytest-dev__pytest-7490",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 21,
+      "direct": 101674.0,
+      "direct_cache": 26448.8,
+      "tokenmizer": 26444.65,
+      "sent_direct": 101674,
+      "sent_tokenmizer": 101653,
+      "needed": 177,
+      "kept_direct": 177,
+      "kept_tokenmizer": 177,
+      "nodes": 36,
+      "session_id": "sweagent_gpt4o__django__django-11283",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 64,
+      "direct": 1198223.0,
+      "direct_cache": 195210.80000000002,
+      "tokenmizer": 141714.25,
+      "sent_direct": 1198223,
+      "sent_tokenmizer": 483044,
+      "needed": 388,
+      "kept_direct": 388,
+      "kept_tokenmizer": 386,
+      "nodes": 21,
+      "session_id": "sweagent_gpt4o__django__django-15781",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 19,
+      "direct": 93229.0,
+      "direct_cache": 29821.55,
+      "tokenmizer": 29810.05,
+      "sent_direct": 93229,
+      "sent_tokenmizer": 93191,
+      "needed": 126,
+      "kept_direct": 126,
+      "kept_tokenmizer": 126,
+      "nodes": 20,
+      "session_id": "sweagent_gpt4o__sympy__sympy-18532",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 34,
+      "direct": 523062.0,
+      "direct_cache": 116956.40000000001,
+      "tokenmizer": 106568.3,
+      "sent_direct": 523062,
+      "sent_tokenmizer": 346877,
+      "needed": 276,
+      "kept_direct": 276,
+      "kept_tokenmizer": 258,
+      "nodes": 74,
+      "session_id": "sweagent_gpt4o__pytest-dev__pytest-5221",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 10,
+      "direct": 33371.0,
+      "direct_cache": 12956.15,
+      "tokenmizer": 12953.1,
+      "sent_direct": 33371,
+      "sent_tokenmizer": 33361,
+      "needed": 119,
+      "kept_direct": 119,
+      "kept_tokenmizer": 119,
+      "nodes": 24,
+      "session_id": "sweagent_gpt4o__pallets__flask-5063",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 67,
+      "direct": 1229951.0,
+      "direct_cache": 198571.6,
+      "tokenmizer": 142790.65,
+      "sent_direct": 1229951,
+      "sent_tokenmizer": 431748,
+      "needed": 448,
+      "kept_direct": 448,
+      "kept_tokenmizer": 419,
+      "nodes": 102,
+      "session_id": "sweagent_gpt4o__django__django-15819",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 57,
+      "direct": 971659.0,
+      "direct_cache": 165674.65,
+      "tokenmizer": 128460.75,
+      "sent_direct": 971659,
+      "sent_tokenmizer": 449518,
+      "needed": 507,
+      "kept_direct": 507,
+      "kept_tokenmizer": 481,
+      "nodes": 37,
+      "session_id": "sweagent_gpt4o__django__django-12747",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 11,
+      "direct": 34295.0,
+      "direct_cache": 14582.25,
+      "tokenmizer": 14573.8,
+      "sent_direct": 34295,
+      "sent_tokenmizer": 34272,
+      "needed": 66,
+      "kept_direct": 66,
+      "kept_tokenmizer": 66,
+      "nodes": 14,
+      "session_id": "sweagent_gpt4o__scikit-learn__scikit-learn-13241",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 11,
+      "direct": 35483.0,
+      "direct_cache": 15299.7,
+      "tokenmizer": 15299.7,
+      "sent_direct": 35483,
+      "sent_tokenmizer": 35483,
+      "needed": 102,
+      "kept_direct": 102,
+      "kept_tokenmizer": 102,
+      "nodes": 18,
+      "session_id": "sweagent_gpt4o__pytest-dev__pytest-7432",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 11,
+      "direct": 30824.0,
+      "direct_cache": 12706.3,
+      "tokenmizer": 12703.15,
+      "sent_direct": 30824,
+      "sent_tokenmizer": 30813,
+      "needed": 86,
+      "kept_direct": 86,
+      "kept_tokenmizer": 86,
+      "nodes": 21,
+      "session_id": "sweagent_gpt4o__sympy__sympy-21055",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 62,
+      "direct": 1011323.0,
+      "direct_cache": 161626.05000000002,
+      "tokenmizer": 116244.2,
+      "sent_direct": 1011323,
+      "sent_tokenmizer": 447428,
+      "needed": 427,
+      "kept_direct": 427,
+      "kept_tokenmizer": 410,
+      "nodes": 24,
+      "session_id": "sweagent_gpt4o__pydata__xarray-4493",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 25,
+      "direct": 170709.0,
+      "direct_cache": 41811.25,
+      "tokenmizer": 41820.45,
+      "sent_direct": 170709,
+      "sent_tokenmizer": 134870,
+      "needed": 177,
+      "kept_direct": 177,
+      "kept_tokenmizer": 175,
+      "nodes": 24,
+      "session_id": "sweagent_gpt4o__sympy__sympy-15011",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 13,
+      "direct": 70637.0,
+      "direct_cache": 27709.15,
+      "tokenmizer": 27705.8,
+      "sent_direct": 70637,
+      "sent_tokenmizer": 70624,
+      "needed": 123,
+      "kept_direct": 123,
+      "kept_tokenmizer": 123,
+      "nodes": 75,
+      "session_id": "sweagent_gpt4o__pytest-dev__pytest-9359",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 30,
+      "direct": 284651.0,
+      "direct_cache": 64640.65,
+      "tokenmizer": 59551.75,
+      "sent_direct": 284651,
+      "sent_tokenmizer": 176433,
+      "needed": 204,
+      "kept_direct": 204,
+      "kept_tokenmizer": 194,
+      "nodes": 31,
+      "session_id": "sweagent_gpt4o__sympy__sympy-20322",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 54,
+      "direct": 1184845.0,
+      "direct_cache": 211720.6,
+      "tokenmizer": 154633.7,
+      "sent_direct": 1184845,
+      "sent_tokenmizer": 448450,
+      "needed": 560,
+      "kept_direct": 560,
+      "kept_tokenmizer": 552,
+      "nodes": 36,
+      "session_id": "sweagent_gpt4o__sympy__sympy-11897",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 57,
+      "direct": 1213081.0,
+      "direct_cache": 207871.15,
+      "tokenmizer": 151388.25,
+      "sent_direct": 1213081,
+      "sent_tokenmizer": 508098,
+      "needed": 300,
+      "kept_direct": 300,
+      "kept_tokenmizer": 284,
+      "nodes": 19,
+      "session_id": "sweagent_gpt4o__astropy__astropy-12907",
+      "system": "sweagent_gpt4o"
+    },
+    {
+      "requests": 56,
+      "direct": 1197114.0,
+      "direct_cache": 206228.4,
+      "tokenmizer": 150092.45,
+      "sent_direct": 1197114,
+      "sent_tokenmizer": 484683,
+      "needed": 521,
+      "kept_direct": 521,
+      "kept_tokenmizer": 491,
+      "nodes": 92,
+      "session_id": "sweagent_gpt4o__sympy__sympy-20639",
+      "system": "sweagent_gpt4o"
+    }
+  ]
+}

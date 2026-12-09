@@ -47,12 +47,14 @@ PRODUCT_REPO = Path(os.environ.get("TOKENMIZER_PRODUCT_REPO", "/home/user/tokenm
 _WORKER = Path(__file__).resolve().with_name("_cost_replay_worker.py")
 
 
-def _replay(session, model: str) -> dict:
+def _replay(session, model: str, payback_ratio=None, min_held=None) -> dict:
     env = dict(os.environ)
     env["PYTHONPATH"] = str(PRODUCT_REPO)
     env.pop("PYTHONSTARTUP", None)
     proc = subprocess.run([sys.executable, str(_WORKER)],
-                          input=json.dumps({"messages": session.messages, "model": model}),
+                          input=json.dumps({"messages": session.messages, "model": model,
+                                            "payback_ratio": payback_ratio,
+                                            "min_held": min_held}),
                           capture_output=True, text=True, env=env, cwd=str(PRODUCT_REPO),
                           timeout=3600)
     if proc.returncode != 0:
@@ -98,6 +100,10 @@ def main() -> int:
     ap.add_argument("--per-system", type=int, default=20)
     ap.add_argument("--model", default="claude-sonnet-5")
     ap.add_argument("--json", required=True)
+    ap.add_argument("--payback-ratio", type=float,
+                    help="sensitivity analysis: override the window's payback ratio")
+    ap.add_argument("--min-held", type=int,
+                    help="sensitivity analysis: override the fast-growth threshold")
     args = ap.parse_args()
 
     by_system: dict[str, list] = defaultdict(list)
@@ -112,7 +118,7 @@ def main() -> int:
     rows, failures, started = [], 0, time.monotonic()
     for i, s in enumerate(sample):
         try:
-            r = _replay(s, args.model)
+            r = _replay(s, args.model, args.payback_ratio, args.min_held)
         except Exception as e:     # noqa: BLE001 — counted and reported
             failures += 1
             print(f"  [FAIL] {s.id}: {str(e)[:300]}", file=sys.stderr)
@@ -125,6 +131,7 @@ def main() -> int:
 
     from benchmarks.memorybench.methods import tokenmizer_real
     result = {"split": args.split, "model": args.model, "per_system": args.per_system,
+              "payback_ratio": args.payback_ratio, "min_held": args.min_held,
               "failures": failures, "tokenmizer_product": tokenmizer_real.product_revision(),
               "overall": summarise(rows),
               "per_system": {sy: summarise([r for r in rows if r["system"] == sy])

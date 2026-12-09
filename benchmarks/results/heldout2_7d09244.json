@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T14:03:17.753943+00:00",
+  "generated": "2026-12-09T18:12:37.232326+00:00",
   "corpus": "80 sessions (80 synthetic, 0 real) \u00b7 1708 turns \u00b7 1339 labelled items \u00b7 16 domains \u00b7 registers: explicit, implicit, mixed, semi",
   "threshold": 0.6,
   "bootstrap_iterations": 2000,
@@ -77,7 +77,7 @@
       "avg_resume_tokens": 157.3,
       "avg_total_tokens": 318.7,
       "avg_compression_ratio": 2.04,
-      "avg_extract_ms": 220.982,
+      "avg_extract_ms": 233.169,
       "avg_node_count": 15.9,
       "macro_f1_by_register": {
         "explicit": 0.9109,
@@ -164,7 +164,7 @@
       "avg_resume_tokens": 61.0,
       "avg_total_tokens": 318.7,
       "avg_compression_ratio": 6.69,
-      "avg_extract_ms": 0.662,
+      "avg_extract_ms": 0.757,
       "avg_node_count": 7.1,
       "macro_f1_by_register": {
         "explicit": 0.5817,
@@ -251,7 +251,7 @@
       "avg_resume_tokens": 62.2,
       "avg_total_tokens": 318.7,
       "avg_compression_ratio": 6.07,
-      "avg_extract_ms": 0.366,
+      "avg_extract_ms": 0.393,
       "avg_node_count": 7.9,
       "macro_f1_by_register": {
         "explicit": 0.5285,
@@ -338,7 +338,7 @@
       "avg_resume_tokens": 59.9,
       "avg_total_tokens": 318.7,
       "avg_compression_ratio": 6.88,
-      "avg_extract_ms": 0.7,
+      "avg_extract_ms": 0.713,
       "avg_node_count": 7.1,
       "macro_f1_by_register": {
         "explicit": 0.5817,
@@ -425,7 +425,7 @@
       "avg_resume_tokens": 31.1,
       "avg_total_tokens": 318.7,
       "avg_compression_ratio": 16.36,
-      "avg_extract_ms": 0.268,
+      "avg_extract_ms": 0.336,
       "avg_node_count": 3.3,
       "macro_f1_by_register": {
         "explicit": 0.3618,
@@ -599,7 +599,7 @@
       "avg_resume_tokens": 284.6,
       "avg_total_tokens": 318.7,
       "avg_compression_ratio": 1.11,
-      "avg_extract_ms": 0.011,
+      "avg_extract_ms": 0.012,
       "avg_node_count": 28.1,
       "macro_f1_by_register": {
         "explicit": 0.2033,

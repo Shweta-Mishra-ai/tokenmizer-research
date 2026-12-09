@@ -143,7 +143,16 @@ def extract_typed(text: str) -> dict[str, set]:
 
 
 def build_resume(name: str, cats: dict[str, set], limits: dict[str, int] | None = None) -> str:
+    """Each category's items in sorted order before the per-category cap.
+
+    `cats` holds sets, and this took `list(cats[...])[:limit]`: set order
+    follows Python's per-process string-hash randomisation, so which items
+    survived the cap changed from run to run. On the 716-session real test
+    split the Graphiti-/Mem0-/GraphRAG-style resume coverage moved by 2-4
+    points between hash seeds (results reported before this fix carry that
+    noise). Sorted order is arbitrary but reproducible."""
     limits = limits or {"completed": 8, "pending": 5, "decisions": 8, "files": 6, "errors": 5}
+    cats = {k: sorted(v) for k, v in cats.items()}
     lines = [f"[{name}]"]
     if cats.get("completed"):
         lines.append("DONE: " + ", ".join(list(cats["completed"])[:limits["completed"]]))

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T14:02:24.900465+00:00",
+  "generated": "2026-12-09T18:11:42.790794+00:00",
   "corpus": "80 sessions (80 synthetic, 0 real) \u00b7 1764 turns \u00b7 1387 labelled items \u00b7 16 domains \u00b7 registers: explicit, implicit, mixed, semi",
   "threshold": 0.6,
   "bootstrap_iterations": 2000,
@@ -77,7 +77,7 @@
       "avg_resume_tokens": 155.4,
       "avg_total_tokens": 369.1,
       "avg_compression_ratio": 2.4,
-      "avg_extract_ms": 209.742,
+      "avg_extract_ms": 233.09,
       "avg_node_count": 16.3,
       "macro_f1_by_register": {
         "explicit": 0.9108,
@@ -164,7 +164,7 @@
       "avg_resume_tokens": 55.9,
       "avg_total_tokens": 369.1,
       "avg_compression_ratio": 7.97,
-      "avg_extract_ms": 0.736,
+      "avg_extract_ms": 0.799,
       "avg_node_count": 7.2,
       "macro_f1_by_register": {
         "explicit": 0.3495,
@@ -250,8 +250,8 @@
       ],
       "avg_resume_tokens": 57.3,
       "avg_total_tokens": 369.1,
-      "avg_compression_ratio": 7.64,
-      "avg_extract_ms": 0.424,
+      "avg_compression_ratio": 7.65,
+      "avg_extract_ms": 0.489,
       "avg_node_count": 7.0,
       "macro_f1_by_register": {
         "explicit": 0.3492,
@@ -338,7 +338,7 @@
       "avg_resume_tokens": 54.9,
       "avg_total_tokens": 369.1,
       "avg_compression_ratio": 8.2,
-      "avg_extract_ms": 0.748,
+      "avg_extract_ms": 0.849,
       "avg_node_count": 7.2,
       "macro_f1_by_register": {
         "explicit": 0.3495,
@@ -425,7 +425,7 @@
       "avg_resume_tokens": 28.4,
       "avg_total_tokens": 369.1,
       "avg_compression_ratio": 18.3,
-      "avg_extract_ms": 0.286,
+      "avg_extract_ms": 0.309,
       "avg_node_count": 3.2,
       "macro_f1_by_register": {
         "explicit": 0.1944,
@@ -512,7 +512,7 @@
       "avg_resume_tokens": 178.8,
       "avg_total_tokens": 369.1,
       "avg_compression_ratio": 2.15,
-      "avg_extract_ms": 0.003,
+      "avg_extract_ms": 0.004,
       "avg_node_count": 15.9,
       "macro_f1_by_register": {
         "explicit": 0.1684,
@@ -599,7 +599,7 @@
       "avg_resume_tokens": 290.9,
       "avg_total_tokens": 369.1,
       "avg_compression_ratio": 1.27,
-      "avg_extract_ms": 0.011,
+      "avg_extract_ms": 0.012,
       "avg_node_count": 26.1,
       "macro_f1_by_register": {
         "explicit": 0.1894,
@@ -686,7 +686,7 @@
       "avg_resume_tokens": 189.1,
       "avg_total_tokens": 369.1,
       "avg_compression_ratio": 1.96,
-      "avg_extract_ms": 0.028,
+      "avg_extract_ms": 0.032,
       "avg_node_count": 17.6,
       "macro_f1_by_register": {
         "explicit": 0.1602,

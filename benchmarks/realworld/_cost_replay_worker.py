@@ -46,6 +46,16 @@ def main() -> int:
         sys.stdout.write(json.dumps({"requests": 0}))
         return 0
     model = req.get("model", "claude-sonnet-5")
+    # Sensitivity analysis only (cost_replay --payback-ratio / --min-held):
+    # override the window's two thresholds in this process. Both are read
+    # at request time, so setting them before the replay is enough.
+    if req.get("payback_ratio") is not None or req.get("min_held") is not None:
+        from tokenmizer.api import app as A
+        from tokenmizer.compression import window as Wm
+        if req.get("payback_ratio") is not None:
+            A._smart_window.payback_ratio = float(req["payback_ratio"])
+        if req.get("min_held") is not None:
+            Wm._MIN_HELD_REQUESTS = int(req["min_held"])
     plain = R._direct_trace(requests, model, False)
     cached = R._direct_trace(requests, model, True)
     proxied, nodes = R._proxy_trace(requests, model)
