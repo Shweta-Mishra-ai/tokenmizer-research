@@ -738,6 +738,38 @@ length. We did not inspect the test sessions. At the same time, retention rises 
 $97.0\%$: trimming later and less often also removes less of what the
 agent goes on to use.
 
+\begin{table}[t]
+\centering
+\caption{Sensitivity of the corrected window to the payback ratio
+$\alpha$ and the minimum hold $K$, dev split (40 sessions, 1{,}296
+requests, the same sessions in every row). Saving is against a
+self-caching client; the last column is the share of sessions that cost more than
+that client.}
+\label{tab:sens}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+$\alpha$ & $K$ & Saving (\%) & Retention (\%) & Dearer sessions \\
+\midrule
+\csname @@input\endcsname rows_sensitivity.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Sensitivity.} Table~\ref{tab:sens} varies the two constants on the same 40
+dev sessions. The payback ratio trades saving against risk: at
+$\alpha=1$ the saving falls to $9.5\%$ and 57\% of sessions cost more
+than a self-caching client, because trims are made that never pay back;
+at $\alpha=8$ no session costs more and retention rises to $97.6\%$, but
+trims come so late that the saving falls to $15.9\%$. $\alpha=4$ gives the
+highest saving with 8\% of sessions dearer. The minimum hold $K$ barely
+matters between 2 and 8 (saving $19.2$--$19.5\%$). This table uses the
+same dev sessions on which $\alpha=4$ and $K=4$ were chosen, so it shows
+the shape of the trade-off, not an independent test; the held-out
+evidence for the chosen values is the single test-split measurement
+above.
+
 \subsection{Chat traffic and the output instruction}
 \label{sec:chatcost}
 

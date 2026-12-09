@@ -113,6 +113,22 @@ instruction gate that waits for an actual cut.
 
 Only then was the test split replayed, once, at `1348380`.
 
+**Sensitivity (dev split, same 40 sessions, `1348380`; `sensitivity/`).**
+Run after the fix, with `--payback-ratio` / `--min-held` overrides:
+
+| α | K | Saving vs self-caching client [95% CI] | Retention | Sessions dearer |
+|---|---|---:|---:|---:|
+| 1 | 4 | 9.5% [0.3, 15.6] | 94.5% | 57% |
+| 2 | 4 | 15.4% [8.0, 20.4] | 94.2% | 42% |
+| **4 (default)** | 4 | **19.5% [13.6, 23.6]** | 96.2% | 8% |
+| 8 | 4 | 15.9% [10.0, 20.9] | 97.6% | 0% |
+| 4 | 2 | 19.2% [13.2, 23.4] | 96.2% | 10% |
+| 4 | 8 | 19.4% [13.6, 23.5] | 96.2% | 8% |
+
+α trades saving for risk; K hardly matters between 2 and 8. These are the
+same dev sessions on which α=4 and K=4 were chosen, so this shows the shape of
+the trade-off, not an independent test.
+
 ## 4. Chat replay (product `benchmarks/savings`)
 
 `product_7d09244/savings.txt`, `product_8ae7d10/savings.txt` and
