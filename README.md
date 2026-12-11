@@ -7,6 +7,38 @@ the manuscript for the associated paper. The product itself is maintained
 separately at
 [`Shweta-Mishra-ai/tokenmizer`](https://github.com/Shweta-Mishra-ai/tokenmizer).
 
+## New manuscript (2026-12): cache-aware memory, real-traffic cost
+
+**Cache-Aware Structured Memory for LLM Agents: Evidence from 1,467 Real
+Agent Sessions** (IEEE TKDE format), [`paper/tkde/`](paper/tkde/). The full
+write-up of every number, with the defect and its fix, is
+[`benchmarks/results/REPORT_2026-12_cache_aware.md`](benchmarks/results/REPORT_2026-12_cache_aware.md).
+
+Everything was re-run on product commit `7d09244` (0.6.1). Three analyses
+are new:
+
+- **Memory per token** ([`budget_sweep.py`](benchmarks/realworld/budget_sweep.py)).
+  On the 716-session test split, a 200-token TokenMizer resume carries 50% of
+  runtime errors. A recent-message window of the same size carries 3%.
+- **Input cost and retention on real agent traffic**
+  ([`cost_replay.py`](benchmarks/realworld/cost_replay.py)). Test sessions are
+  replayed through the real proxy under an exact prompt-cache model. At
+  `7d09244` the proxy cost **36.1% more** than a client caching its own
+  history; the project's synthetic chat benchmark could not show this. The
+  cause was diagnosed on the dev split only, and two cache-aware windowing
+  rules were added (product PR #105, `1348380`). Measured once on the test
+  split, the proxy then **saves 15.8%** (paired +51.9 points [46.0, 57.6]).
+  Retention of what the agent used next rises from 91.3% to 97.0%.
+- **Contamination ledger.** Synthetic corpora used during development score
+  92–93% macro F1; untouched ones score 59–65%. The gap is reported as a
+  result.
+
+A research-code defect was also found and fixed: the structural baselines'
+resume order depended on Python hash randomisation (2–4 points of run-to-run
+noise in their resume coverage).
+
+The section below describes the earlier manuscript, kept for reference.
+
 ## Paper
 
 **TokenMizer: Graph-Structured Session Memory for Long-Horizon LLM Context

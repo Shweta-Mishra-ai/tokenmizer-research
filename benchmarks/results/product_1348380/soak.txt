@@ -1,0 +1,116 @@
+  soak: request 0/1000, 19 ms, RSS 124 MB
+  soak: request 100/1000, 78 ms, RSS 167 MB
+  soak: request 200/1000, 162 ms, RSS 190 MB
+  soak: request 300/1000, 179 ms, RSS 209 MB
+  soak: request 400/1000, 215 ms, RSS 228 MB
+  soak: request 500/1000, 283 ms, RSS 247 MB
+  soak: request 600/1000, 246 ms, RSS 273 MB
+  soak: request 700/1000, 316 ms, RSS 293 MB
+  soak: request 800/1000, 537 ms, RSS 345 MB
+  soak: request 900/1000, 533 ms, RSS 367 MB
+{
+  "turns": 1000,
+  "requests": 1000,
+  "run_seconds": 326.1,
+  "history_mb_at_end": 19.7,
+  "upstream_mb_last_request": 0.215,
+  "giant_turn": 750,
+  "giant_mb": 4.0,
+  "latency_ms": {
+    "first10pct_p50": 54.4,
+    "last10pct_p50": 662.2,
+    "last10pct_p95": 1050.2,
+    "max": 1569.2,
+    "max_at_turn": 750
+  },
+  "rss_mb": {
+    "start": 114.0,
+    "end": 408.8,
+    "samples": [
+      [
+        0,
+        123.7
+      ],
+      [
+        100,
+        166.5
+      ],
+      [
+        200,
+        190.3
+      ],
+      [
+        300,
+        208.7
+      ],
+      [
+        400,
+        228.1
+      ],
+      [
+        500,
+        247.0
+      ],
+      [
+        600,
+        272.7
+      ],
+      [
+        700,
+        293.4
+      ],
+      [
+        800,
+        345.3
+      ],
+      [
+        900,
+        367.3
+      ]
+    ]
+  },
+  "graph_nodes": 500,
+  "storage_mb": 45.82,
+  "facts": {
+    "decision": {
+      "n": 10,
+      "graph": 10,
+      "recall": 10,
+      "restart": 10
+    },
+    "error": {
+      "n": 10,
+      "graph": 10,
+      "recall": 10,
+      "restart": 10
+    },
+    "pending": {
+      "n": 10,
+      "graph": 10,
+      "recall": 10,
+      "restart": 10
+    },
+    "file": {
+      "n": 10,
+      "graph": 10,
+      "recall": 10,
+      "restart": 10
+    },
+    "done": {
+      "n": 10,
+      "graph": 10,
+      "recall": 10,
+      "restart": 10
+    }
+  },
+  "facts_total": {
+    "n": 50,
+    "graph": 50,
+    "recall": 50,
+    "restart": 50
+  },
+  "lost_in_graph": [],
+  "not_recalled": [],
+  "tail_altered_at": [],
+  "tail_altered_count": 0
+}

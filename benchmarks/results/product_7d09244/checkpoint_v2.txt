@@ -1,0 +1,33 @@
+
+TokenMizer — Benchmark v2: Graph vs Summary
+=================================================================
+Session                Method        Task R  Decision R  File R   Info%
+-----------------------------------------------------------------
+tiktoken could not load an encoding for model 'gpt-4o' (ProxyError: HTTPSConnectionPool(host='openaipublic.blob.core.windows.net', port=443): Max retries exceeded with url: /encodings/o200k_base.tiktoken (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))). Falling back to a char/4 estimate for this model. If this is a network error, the BPE vocabulary could not be downloaded — pre-populate TIKTOKEN_CACHE_DIR to run without egress.
+fastapi_auth           Graph            80%        100%    100%     93%
+                       Summary          60%        100%    100%     87%
+                       Δ Graph-Sum                              +    7%
+                       (tokens)     resume=189t  nodes=29  226ms
+
+react_dashboard        Graph            67%        100%    100%     89%
+                       Summary          67%         60%    100%     76%
+                       Δ Graph-Sum                              +   13%
+                       (tokens)     resume=169t  nodes=19  17ms
+
+ml_pipeline            Graph           100%         75%    100%     92%
+                       Summary         100%         50%     75%     75%
+                       Δ Graph-Sum                              +   17%
+                       (tokens)     resume=144t  nodes=13  12ms
+
+=================================================================
+AVERAGE                Graph                                        91%
+                       Summary                                      79%
+                       Δ advantage                              +   12%
+
+Detailed averages (Graph/Heuristic only):
+  Task Recall:      82%
+  Decision Recall:  92%
+  File Recall:      100%
+  Avg resume size:  167 tokens
+
+Saved: benchmark_v2_results.json

@@ -1,0 +1,30 @@
+==========================================================================
+TokenMizer — resume quality: what survives windowing
+==========================================================================
+Facts stated in turns that windowing drops, and whether the resume
+block still carries them. See this module's docstring for what the
+fixture number does and does not prove.
+
+  session                     kept      kept    block    block
+                          (before)   (after) (before)  (after)
+  ------------------------------------------------------------
+tiktoken could not load an encoding for model 'gpt-4o' (ProxyError: HTTPSConnectionPool(host='openaipublic.blob.core.windows.net', port=443): Max retries exceeded with url: /encodings/o200k_base.tiktoken (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))). Falling back to a char/4 estimate for this model. If this is a network error, the BPE vocabulary could not be downloaded — pre-populate TIKTOKEN_CACHE_DIR to run without egress.
+  bundle_budget                0/2       2/2      100      125
+  latency_target               0/2       2/2      119      143
+  deadline_and_owner           0/2       2/2      102      127
+  ------------------------------------------------------------
+  total                         0%      100%      321      395
+
+  Out-of-ontology retention : 0% -> 100%
+  Resume block cost         : +74 tokens over 3 sessions (25 per session)
+
+Captured transcripts — the block must not lose what it already held
+
+  ok   real_audit_concurrency        107 ->   124 tokens
+  ok   real_audit_corruption         122 ->   122 tokens
+  ok   real_audit_extraction         147 ->   174 tokens
+  ok   real_audit_persistence        125 ->   155 tokens
+  ok   real_audit_security           103 ->   103 tokens
+  ok   real_audit_tokenizer           85 ->    97 tokens
+
+  Sections lost on real sessions: 0
